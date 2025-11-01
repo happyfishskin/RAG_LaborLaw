@@ -1,9 +1,4 @@
-# RAG_LaborLaw
-好的，我已將您提供的所有程式碼和流程，以及前面為您撰寫的 README 內容，整理成一個完整的 Markdown (`.md`) 檔案格式。
 
-這個 Markdown 文件包含了從環境設定、程式碼片段到執行步驟的完整說明，非常適合直接用作專案文件或筆記。
-
------
 
 # 📖 勞動基準法 RAG 實戰筆記 (LangChain + Ollama + Pinecone)
 
