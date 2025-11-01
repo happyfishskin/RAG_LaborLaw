@@ -35,7 +35,9 @@ curl -fsSL https://ollama.com/install.sh | sh
 # 2. 下載所需的模型
 ollama pull llama3
 ollama pull quentinz/bge-large-zh-v1.5
+
 ```
+
 
 ### 2\. 解決網路連線問題 (Colab/外部連線)
 
@@ -49,7 +51,7 @@ OLLAMA_HOST=0.0.0.0 ollama serve
 > ⚠️ **注意:** 請將程式碼中的 `ollama_url` 替換為您的 ngrok 或公開網址。
 >
 > ```python
-> ollama_url = "https://hypochromic-margret-noncorruptibly.ngrok-free.dev" # <-- 請替換為您的實際網址
+> ollama_url = "" # <-- 請替換為您的實際網址
 > ```
 
 ### 3\. Python 套件安裝
